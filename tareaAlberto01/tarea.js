@@ -66,7 +66,7 @@ function agregarTarea(descripcion,pioridad){
 
 function listarTarea (tareas){
     tareas.forEach((indice, numTarea) => {
-        alert(numTarea + " - " + indice.descripcion + " | Prioridad: " + indice.prioridad + " | Estado: " + indice.estado);
+        alert(numTarea + " : " + indice.descripcion + " Prioridad: " + indice.prioridad + " Estado: " + indice.estado);
     });
 }
 
@@ -97,7 +97,7 @@ function listarPendiente(tareas){
         }else{
             tareas.forEach((indice, numTarea) => {
                 if(indice.estado =="pendiente"){
-                alert(numTarea + " - " + indice.descripcion + " | Prioridad: " + indice.prioridad + " | Estado: " + indice.estado);
+                alert(numTarea + " : " + indice.descripcion + " Prioridad: " + indice.prioridad + " Estado: " + indice.estado);
             }else{
                 alert("No tienes tareas pendiente");
             }
@@ -108,5 +108,6 @@ function listarPendiente(tareas){
 function ordenarPorPrioridad(tareas){
     tareas.sort((a, b) => a.prioridad - b.prioridad);
 }
+
 
 
